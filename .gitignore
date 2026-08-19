@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Compiled output
+bin/
+out/
+target/
+*.class
+
+# Secrets
+.env
