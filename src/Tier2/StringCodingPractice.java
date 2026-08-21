@@ -120,15 +120,33 @@ public class StringCodingPractice {
 
     // 42. Check whether one String is a rotation of another.
     public boolean isRotation(String first, String second) {
-        // TODO: Write your logic here.
-        return false;
+        return first.length() == second.length()
+                && (first + first).contains(second);
     }
 
     // 43. Compress consecutive characters.
     // Example: "aaabbcccc" -> "a3b2c4"
     public String compressString(String input) {
-        // TODO: Write your logic here.
-        return "";
+        if (input == null || input.isEmpty()) {
+            return "";
+        }
+
+        StringBuilder result = new StringBuilder();
+        int count = 1;
+
+        for (int i = 1; i <= input.length(); i++) {
+            if (i < input.length() && input.charAt(i) == input.charAt(i - 1)) {
+                count++;
+            } else {
+                result.append(input.charAt(i - 1));
+                if (count > 1) {
+                    result.append(count);
+                }
+                count = 1;
+            }
+        }
+
+        return result.toString();
     }
 
     // 44. Find the most frequently occurring character.
@@ -144,6 +162,11 @@ public class StringCodingPractice {
     public List<String> findAllPermutations(String input) {
         // TODO: Write your logic here.
         return Collections.emptyList();
+    }
+    // 46. Check whether one String is a rotation of another.
+    public String stringRotation(String first, int n) {
+        n=n% first.length();
+        return first.substring(n) + first.substring(0, n);
     }
 
     public static void main(String[] args) {
@@ -187,12 +210,14 @@ public class StringCodingPractice {
                 + practice.isRotation("waterbottle", "erbottlewat"));
 
         System.out.println("43. Compressed string: "
-                + practice.compressString("aaabbcccc"));
+                + practice.compressString("abbcccc"));
 
         System.out.println("44. Most frequently occurring character: "
                 + practice.findMostFrequentCharacter("successes"));
 
         System.out.println("45. All permutations: "
                 + practice.findAllPermutations("ABC"));
+        System.out.println("46. String rotation: "
+                + practice.stringRotation("Shradha", 8));
     }
 }
