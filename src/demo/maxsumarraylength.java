@@ -64,7 +64,7 @@ public class maxsumarraylength {
             //calculate the prefix sum till index i:
             sum += a[i];
 
-            // if the sum = k, update the maxLen:
+            // if the sum = k, update the minLen:
             if (sum == k) {
                 minLen = Math.min(minLen, i + 1);
                 start=0;
@@ -94,8 +94,8 @@ public class maxsumarraylength {
         	System.out.println("Not found");
         }
         else{
-        	System.out.println(start+"  " +end);
-        System.out.println(minLen);  }    
+        	System.out.println("start: "+ start+" end: " +end);
+        System.out.println("Min length is  : "+ minLen);  }
 
         
     }
@@ -129,7 +129,7 @@ public class maxsumarraylength {
         getLongestSubarray(a, k); 
         int[] arr = {3, 1, 2, 4};
         int count = 6;
-        int cnt = findAllSubarraysWithGivenSum(arr, count);
+      //  int cnt = findAllSubarraysWithGivenSum(arr, count);
     }
 }
 
