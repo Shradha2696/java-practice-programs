@@ -1,4 +1,4 @@
-package SLIDINGWINDOW;
+package STRING_SLIDING_WINDOW;
 
 public class LongestRepeatingCharacterReplacement {
     public static int characterReplacement(String s, int k) {

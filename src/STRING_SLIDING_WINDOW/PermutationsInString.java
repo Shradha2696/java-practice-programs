@@ -1,4 +1,4 @@
-package SLIDINGWINDOW;
+package STRING_SLIDING_WINDOW;
 
 import java.util.HashMap;
 import java.util.stream.Collectors;
