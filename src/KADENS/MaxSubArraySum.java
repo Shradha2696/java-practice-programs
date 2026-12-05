@@ -12,7 +12,7 @@ public class MaxSubArraySum {
         for(int num : nums) {
             cursum+=num;
             maxSum=Math.max(cursum, maxSum);
-            if(cursum<0) cursum=0;
+            if(cursum<0) cursum=0; // reset cursum if it becomes negative
         }
         return maxSum;
     }
