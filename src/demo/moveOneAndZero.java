@@ -11,7 +11,7 @@ public class moveOneAndZero {
         ArrayList<Integer> arr2 = new ArrayList<>(Arrays.asList(new Integer[] {0, 1, 1, 1, 0, 1}));
         ArrayList<Integer> arr3 = new ArrayList<>(Arrays.asList(new Integer[] {0, 2, 4, 8, 0, 1}));
         sortArray(arr, n);
-        moveallzeros(arr3, n);
+       // moveallzeros(arr3, n);
         System.out.println("After sorting:");
         for (int i = 0; i < n; i++) {
             System.out.print(arr.get(i) + " ");
