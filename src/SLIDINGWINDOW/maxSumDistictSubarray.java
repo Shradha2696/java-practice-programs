@@ -29,7 +29,7 @@ public class maxSumDistictSubarray {
                 }
             }
 
-            if (i >= k - 1 && frequency.size() == k) {
+            if (i >= k - 1 && frequency.size() == k) {//valid  window
                 maxSum = Math.max(maxSum, windowSum);
             }
         }

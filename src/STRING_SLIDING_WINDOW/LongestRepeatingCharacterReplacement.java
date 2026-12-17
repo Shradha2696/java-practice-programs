@@ -27,7 +27,7 @@ public class LongestRepeatingCharacterReplacement {
         return maxLength;
     }
     public static void main(String[] args) {
-        String s = "AABABBA";
+        String s = "AAAABBA";
         int k = 1;
         int length = characterReplacement(s, k);
         System.out.println("The length of the longest substring after replacement is: " + length);

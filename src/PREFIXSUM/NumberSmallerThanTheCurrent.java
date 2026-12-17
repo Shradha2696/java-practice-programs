@@ -1,4 +1,4 @@
-package Sorting;
+package PREFIXSUM;
 
 import java.util.HashMap;
 import java.util.Map;
