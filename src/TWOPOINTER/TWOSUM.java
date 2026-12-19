@@ -19,7 +19,7 @@ public class TWOSUM {
     public static void main(String[] args) {
         TWOSUM obj = new TWOSUM();
         int[] numbers = {2, 7, 11, 15};
-        int target = 9;
+        int target = 14;
         int[] result = obj.twoSum(numbers, target);
         System.out.println("Indices of the two numbers that add up to the target: [" + result[0] + ", " + result[1] + "]");
     }
