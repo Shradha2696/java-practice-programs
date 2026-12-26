@@ -11,6 +11,7 @@ public class SortColors {
                 low++;
                 mid++;
             }
+            //here we swap high mid
             else if(nums[mid]==2){
                 int temp=nums[high];
                 nums[high]=nums[mid];

@@ -8,6 +8,7 @@ public class THREESUM {
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
         Arrays.sort(nums);
+        //here nums.length-2 because we need at least 3 numbers to form a triplet
         for (int i = 0; i < nums.length - 2; i++){
             if(i>0 && nums[i]==nums[i-1]) continue; // skip duplicates
             int left = i + 1;
